@@ -1,7 +1,1 @@
-echo "# Poppy-Befortime" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/s1llyc4k3y1/Poppy-Befortime.git
-git push -u origin main
+
